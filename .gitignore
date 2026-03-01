@@ -1,0 +1,65 @@
+# =========================
+# ENV FILES (SECRETS)
+# =========================
+.env
+.env.local
+.env.*.local
+
+# =========================
+# COMPOSER
+# =========================
+/vendor/
+composer.lock
+
+# =========================
+# LOGS
+# =========================
+*.log
+logs/
+storage/logs/
+
+# =========================
+# CACHE / TEMP
+# =========================
+cache/
+storage/cache/
+tmp/
+
+# =========================
+# UPLOADS (if stored locally)
+# =========================
+public/uploads/
+public/storage/
+public/storage/uploads
+
+# =========================
+# IDE / EDITOR
+# =========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# =========================
+# OS FILES
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# DOCKER (if generated files)
+# =========================
+docker-compose.override.yml
+
+# =========================
+# TEST COVERAGE
+# =========================
+coverage/
+.phpunit.result.cache
+
+# =========================
+# NODE (if you ever add tooling)
+# =========================
+node_modules/
+npm-debug.log
+yarn-error.log
